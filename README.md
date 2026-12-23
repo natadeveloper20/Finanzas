@@ -4,7 +4,7 @@
 
 > **Tu plata, clara.** Sabé cuánto tenés, en qué se va y cómo crece.
 
-👉 **[Abrir la app](https://natadeveloper20.github.io/finanzas/)**
+👉 **[Abrir la app](https://natadeveloper20.github.io/Finanzas/centro-financiero/)**
 
 Sin registro, sin contraseñas, sin servidores. Entrás y la usás.
 
