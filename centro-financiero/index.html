@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Finanzas">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Centro financiero</title>
+<meta name="claude:search" content="Plataforma de finanzas personales e inversiones en español. Permite registrar cuentas, ingresos, gastos, presupuestos, objetivos de ahorro e inversiones en ARS y USD, con gráficos, calendario, simuladores e informes exportables. Estilo fintech con modo claro y oscuro.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <aside id="side"><div class="brand"><i></i>Centro financiero</div><nav id="nav"></nav><p id="estado" class="estado">Conectando…</p></aside>
+  <div id="veil"></div>
+  <div id="main">
+    <header>
+      <button class="icon" id="burger" aria-label="Abrir menú">☰</button>
+      <h1 id="titulo">Resumen</h1>
+      <div class="tools">
+        <select id="moneda" aria-label="Moneda de visualización"><option>ARS</option><option>USD</option></select>
+        <select id="tc" aria-label="Tipo de cambio"></select>
+        <button class="icon" id="tema" aria-label="Cambiar tema claro u oscuro">◐</button>
+      </div>
+    </header>
+    <div id="avisos"></div>
+    <main id="view"><p class="vacio">Cargando tus datos…</p></main>
+  </div>
+  <nav id="tabs"></nav>
+</div>
+<div id="modal" hidden><div class="caja" role="dialog" aria-modal="true"></div></div>
+<div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script src="core.js"></script>
+<script src="store.js"></script>
+<script src="ui.js"></script>
+<script src="modulos.js"></script>
+<script src="informes.js"></script>
+<script>App.start();if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();</script>
+</body>
+</html>
